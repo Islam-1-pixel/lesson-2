@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#cec79d",
+                    "surface-container-high": "#322820",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#c8c8af",
+                    "inverse-surface": "#f1dfd3",
+                    "surface-dim": "#1a120b",
+                    "on-primary-fixed": "#1f1c02",
+                    "primary-container": "#d5cea3",
+                    "surface-container-low": "#221a13",
+                    "on-secondary-fixed": "#281810",
+                    "background": "#1a120b",
+                    "tertiary-container": "#cfcfb6",
+                    "surface-tint": "#cec79d",
+                    "error": "#ffb4ab",
+                    "secondary-container": "#574238",
+                    "surface": "#1a120b",
+                    "on-background": "#f1dfd3",
+                    "on-surface": "#f1dfd3",
+                    "tertiary": "#ebebd1",
+                    "inverse-on-surface": "#382f26",
+                    "secondary-fixed": "#fbdcce",
+                    "on-tertiary-container": "#575844",
+                    "outline": "#949184",
+                    "on-secondary": "#3f2c23",
+                    "surface-container-highest": "#3d332b",
+                    "on-tertiary-fixed": "#1b1d0d",
+                    "inverse-primary": "#645f3c",
+                    "on-secondary-container": "#cbafa2",
+                    "surface-variant": "#3d332b",
+                    "on-surface-variant": "#cbc6b9",
+                    "surface-container-lowest": "#140d06",
+                    "primary": "#f2eabd",
+                    "on-error": "#690005",
+                    "surface-container": "#271e16",
+                    "on-primary-fixed-variant": "#4c4827",
+                    "on-secondary-fixed-variant": "#574238",
+                    "outline-variant": "#49473c",
+                    "error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#474835",
+                    "secondary": "#dec1b3",
+                    "tertiary-fixed": "#e4e4ca",
+                    "on-primary": "#353113",
+                    "on-tertiary": "#303220",
+                    "on-primary-container": "#5c5835",
+                    "secondary-fixed-dim": "#dec1b3",
+                    "primary-fixed": "#ebe4b7",
+                    "surface-bright": "#42372f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "gutter": "20px",
+                    "margin": "24px",
+                    "md": "16px",
+                    "sm": "8px",
+                    "xxl": "64px",
+                    "xs": "4px",
+                    "xl": "40px",
+                    "unit": "4px"
+            },
+            "fontFamily": {
+                    "display-xl": ["Epilogue"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Epilogue"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Epilogue"]
+            },
+            "fontSize": {
+                    "display-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.08em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopAppBar Section -->
+<header class="bg-[#1A120B]/95 backdrop-blur-md sticky top-0 z-50 border-b border-[#3C2A21] shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#D5CEA3] text-2xl" data-icon="coffee">coffee</span>
+<h1 class="font-['Epilogue'] tracking-tight text-2xl font-bold text-[#D5CEA3]">The Roasted Bean</h1>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#E5E5CB]/70 hover:text-[#E5E5CB] transition-colors" href="#">Меню</a>
+<a class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#E5E5CB]/70 hover:text-[#E5E5CB] transition-colors" href="#">Наша история</a>
+<a class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#E5E5CB]/70 hover:text-[#E5E5CB] transition-colors" href="#">Адреса</a>
+<div class="relative active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[#D5CEA3] cursor-pointer text-2xl" data-icon="shopping_cart" data-weight="fill" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+<span class="absolute -top-2 -right-2 bg-primary-container text-on-primary-container text-[10px] font-bold w-4 h-4 flex items-center justify-center rounded-full">3</span>
+</div>
+</nav>
+</div>
+</header>
+<main class="flex-grow max-w-7xl mx-auto w-full px-6 py-xxl flex flex-col lg:flex-row gap-xl">
+<!-- Cart Items Section -->
+<div class="flex-grow space-y-lg">
+<div class="flex items-baseline justify-between mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary">Ваша корзина</h2>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Выбрано 3 позиции</span>
+</div>
+<!-- Bento Card Item 1 -->
+<div class="bg-surface-container-high rounded-[1.5rem] p-lg flex flex-col sm:flex-row gap-lg items-center shadow-[0_20px_40px_rgba(0,0,0,0.4)] border border-outline-variant/10 hover:border-primary-container/30 transition-all duration-300">
+<div class="w-full sm:w-32 h-32 rounded-xl overflow-hidden shrink-0">
+<img alt="Latte Art" class="w-full h-full object-cover grayscale-[20%] sepia-[10%]" data-alt="A close-up shot of a perfectly crafted caffe latte in a ceramic mug, featuring intricate heart-shaped latte art. The lighting is moody and atmospheric, typical of a high-end coffee shop at dusk. The color palette emphasizes warm browns, deep ambers, and creamy beiges, aligning with a premium, tactile roastery aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7S2PI3we8LzS459xkdU57UraUaQ8C5ng2Vv8EiMcvwskmCvVSdjpLyREjOMwNhRFYF3o1zW7CnJ5kdHAJ0oO5a3v3Lewc8hk5AZcOrhaU4XOUfOpo8kLzaXj8gF3ZNx_qWexVNN21Xtwvf1AvvY0gtNAzb8qjLlCRZyqd93bIS54hhAZgtBj2CxBjO4payMknrYiuJAPteeGL7M3qQ3eJjYKsradNmlcBsIn8Q_TvB8C9vaC65U4kXAdr5W2hYoiY79vyaxYyC3M"/>
+</div>
+<div class="flex-grow flex flex-col gap-sm text-center sm:text-left">
+<h3 class="font-headline-md text-headline-md text-tertiary">Ethiopian Yirgacheffe</h3>
+<p class="font-body-md text-on-surface-variant">V60 Pour Over • Обычный размер</p>
+<div class="flex flex-wrap justify-center sm:justify-start gap-xs mt-xs">
+<span class="bg-surface-container text-on-tertiary-fixed-variant px-sm py-[2px] rounded-full text-[10px] uppercase font-bold tracking-tighter">Цветочный</span>
+<span class="bg-surface-container text-on-tertiary-fixed-variant px-sm py-[2px] rounded-full text-[10px] uppercase font-bold tracking-tighter">Цитрусовый</span>
+</div>
+</div>
+<div class="flex flex-col items-center sm:items-end gap-md">
+<div class="flex items-center bg-surface-container-low rounded-full px-md py-sm border border-outline-variant/20">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="remove">remove</button>
+<span class="mx-lg font-label-md text-on-surface">Бонусные баллы</span>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="add">add</button>
+</div>
+<span class="font-display-xl text-primary text-2xl tracking-tighter">$6.50</span>
+</div>
+</div>
+<!-- Bento Card Item 2 -->
+<div class="bg-surface-container-high rounded-[1.5rem] p-lg flex flex-col sm:flex-row gap-lg items-center shadow-[0_20px_40px_rgba(0,0,0,0.4)] border border-outline-variant/10 hover:border-primary-container/30 transition-all duration-300">
+<div class="w-full sm:w-32 h-32 rounded-xl overflow-hidden shrink-0">
+<img alt="Classic Cappuccino" class="w-full h-full object-cover grayscale-[20%] sepia-[10%]" data-alt="A classic cappuccino served in a textured stone-grey cup, resting on a dark walnut table. The background is softly blurred showing the warm, low-light interior of a modern boutique coffee lounge. The steam rises gently, captured in a beam of morning sunlight, emphasizing a slow living and intentional lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLHoFI-M7Pu8iE0pGpTXC_8j9N0Qi0kENTJDdYzqsNFQjPB85YiX63jP89qoEJOwY9NkWhbmxv9S3IGTBedGEGTeDbw5PEE6DpW3pcNptgZYnlMOjq7xKs_z4pX6TbvEejcwoy4PHUDJsgiYjlqSe7I6zbsu1Y7qde-_tqDsHVO37FE9v-oPQgmbYWUWbntd0EyZ_e62XOeIIqqnMfLCJCrEddDD8rR7Gl-IWVnv5SRlT_k1fP3wHGs3o8w9chb-3Av2DNG5ggPHs"/>
+</div>
+<div class="flex-grow flex flex-col gap-sm text-center sm:text-left">
+<h3 class="font-headline-md text-headline-md text-tertiary">Classic Cappuccino</h3>
+<p class="font-body-md text-on-surface-variant">Овсяное молоко • Горячий</p>
+</div>
+<div class="flex flex-col items-center sm:items-end gap-md">
+<div class="flex items-center bg-surface-container-low rounded-full px-md py-sm border border-outline-variant/20">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="remove">remove</button>
+<span class="mx-lg font-label-md text-on-surface">Бонусные баллы</span>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="add">add</button>
+</div>
+<span class="font-display-xl text-primary text-2xl tracking-tighter">$11.00</span>
+</div>
+</div>
+<!-- Bento Card Item 3 -->
+<div class="bg-surface-container-high rounded-[1.5rem] p-lg flex flex-col sm:flex-row gap-lg items-center shadow-[0_20px_40px_rgba(0,0,0,0.4)] border border-outline-variant/10 hover:border-primary-container/30 transition-all duration-300">
+<div class="w-full sm:w-32 h-32 rounded-xl overflow-hidden shrink-0">
+<img alt="Pain au Chocolat" class="w-full h-full object-cover grayscale-[20%] sepia-[10%]" data-alt="A golden-brown, flaky pain au chocolat pastry placed on a dark, minimalist ceramic plate. The layers of the pastry are clearly visible, showcasing the artisanal craftsmanship. Soft, directional light highlights the buttery texture and the dark chocolate oozing slightly from the side, set against a deep mahogany background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPPXqgRGLkeP3uQOHI6jlNu8wvOw6av1KUjPPImAOeTfScsZJU3ZGaM-2oigqpdy-HTSiQuFJ2IxZPRz_nXpYjL0x_lRu41CkuVgjed5XR92-vF5mBqcuFYiWT6CVhSbr9Gbl1b6JohdFJauNXUz3HDHg8VJ3jM-rzqr8C6t2WzPCR1SpQ5KA1s8bUxjm7Ie835Z2y-Jfi7yE29yOECfkik_8EZIpVnhuRkIeokH77bNFSZaFpQvyQYz4UEPTV8oE1ocsZom2jd50"/>
+</div>
+<div class="flex-grow flex flex-col gap-sm text-center sm:text-left">
+<h3 class="font-headline-md text-headline-md text-tertiary">Artisan Pastry</h3>
+<p class="font-body-md text-on-surface-variant">Шоколадный круассан</p>
+</div>
+<div class="flex flex-col items-center sm:items-end gap-md">
+<div class="flex items-center bg-surface-container-low rounded-full px-md py-sm border border-outline-variant/20">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="remove">remove</button>
+<span class="mx-lg font-label-md text-on-surface">Бонусные баллы</span>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" data-icon="add">add</button>
+</div>
+<span class="font-display-xl text-primary text-2xl tracking-tighter">$4.75</span>
+</div>
+</div>
+</div>
+<!-- Order Summary Section -->
+<aside class="lg:w-96 flex flex-col gap-lg">
+<div class="bg-[#3C2A21] rounded-[1.5rem] p-lg shadow-[0_30px_60px_rgba(0,0,0,0.5)] border border-[#D5CEA3]/10 sticky top-32">
+<h2 class="font-headline-md text-headline-md text-[#D5CEA3] mb-xl">Итог заказа</h2>
+<div class="space-y-md border-b border-outline-variant/20 pb-xl mb-xl">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-on-surface-variant">Сумма</span>
+<span class="font-label-md text-on-surface">$22.25</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md text-on-surface-variant">Сервисный сбор</span>
+<span class="font-label-md text-on-surface">$1.50</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md text-on-surface-variant">Налог</span>
+<span class="font-label-md text-on-surface">$1.84</span>
+</div>
+</div>
+<div class="flex justify-between items-baseline mb-xxl">
+<span class="font-headline-md text-headline-md text-[#D5CEA3]">Итого</span>
+<span class="font-display-xl text-primary text-4xl tracking-tighter">$25.59</span>
+</div>
+<div class="space-y-md">
+<button class="w-full bg-primary-container text-on-primary-container font-label-md py-lg rounded-xl hover:shadow-[0_0_20px_rgba(213,206,163,0.3)] active:scale-[0.98] transition-all flex justify-center items-center gap-md">Оформить заказ <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span></button>
+<button class="w-full bg-transparent border border-[#3C2A21] text-[#E5E5CB] font-label-md py-lg rounded-xl hover:bg-[#3C2A21]/50 transition-all">Добавить ещё</button>
+</div>
+<!-- Pickup Time Visualizer -->
+<div class="mt-xl pt-xl border-t border-outline-variant/20">
+<div class="flex items-center gap-md mb-sm">
+<span class="material-symbols-outlined text-[#D5CEA3]" data-icon="schedule">schedule</span>
+<span class="font-label-sm text-on-surface-variant uppercase tracking-widest">Час пик</span>
+</div>
+<div class="relative h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="absolute left-0 top-0 h-full w-2/3 bg-[#D5CEA3] shadow-[0_0_10px_#D5CEA3]"></div>
+</div>
+<div class="flex justify-between mt-sm">
+<span class="font-label-sm text-primary">10-15 мин</span>
+<span class="font-label-sm text-on-surface-variant">Час пик</span>
+</div>
+</div>
+</div>
+<!-- Promotion Card -->
+<div class="bg-surface-container-low rounded-[1.5rem] p-lg border border-outline-variant/10">
+<div class="flex items-center gap-md mb-md text-[#D5CEA3]">
+<span class="material-symbols-outlined" data-icon="loyalty">loyalty</span>
+<span class="font-label-md">Бонусные баллы</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-md">За этот заказ вы получите <strong class="text-primary">25 зерен</strong>. Всего 10 зерен до бесплатного напитка!</p>
+<div class="flex gap-xs">
+<div class="w-3 h-3 rounded-full bg-primary-container"></div>
+<div class="w-3 h-3 rounded-full bg-primary-container"></div>
+<div class="w-3 h-3 rounded-full bg-primary-container"></div>
+<div class="w-3 h-3 rounded-full bg-primary-container"></div>
+<div class="w-3 h-3 rounded-full bg-surface-container-highest"></div>
+</div>
+</div>
+</aside>
+</main>
+<!-- Footer Section -->
+<footer class="bg-[#1A120B] border-t border-[#3C2A21] full-width mt-auto">
+<div class="max-w-7xl mx-auto px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-lg font-semibold text-[#E5E5CB] font-['Epilogue'] tracking-tight">The Roasted Bean</div>
+<div class="flex gap-8">
+<a class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#E5E5CB]/50 hover:text-[#D5CEA3] transition-colors cursor-pointer" href="#">Меню</a>
+<a class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#E5E5CB]/50 hover:text-[#D5CEA3] transition-colors cursor-pointer" href="#">Наша история</a>
+<a class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#E5E5CB]/50 hover:text-[#D5CEA3] transition-colors cursor-pointer" href="#">Адреса</a>
+<a class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#E5E5CB]/50 hover:text-[#D5CEA3] transition-colors cursor-pointer" href="#">Конфиденциальность</a>
+</div>
+<div class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#E5E5CB]/50">© 2024 The Roasted Bean. Создано для неспешной жизни.</div>
+</div>
+</footer>
+</body></html>

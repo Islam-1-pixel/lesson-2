@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#cec79d",
+                    "surface-container-high": "#322820",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#c8c8af",
+                    "inverse-surface": "#f1dfd3",
+                    "surface-dim": "#1a120b",
+                    "on-primary-fixed": "#1f1c02",
+                    "primary-container": "#d5cea3",
+                    "surface-container-low": "#221a13",
+                    "on-secondary-fixed": "#281810",
+                    "background": "#1a120b",
+                    "tertiary-container": "#cfcfb6",
+                    "surface-tint": "#cec79d",
+                    "error": "#ffb4ab",
+                    "secondary-container": "#574238",
+                    "surface": "#1a120b",
+                    "on-background": "#f1dfd3",
+                    "on-surface": "#f1dfd3",
+                    "tertiary": "#ebebd1",
+                    "inverse-on-surface": "#382f26",
+                    "secondary-fixed": "#fbdcce",
+                    "on-tertiary-container": "#575844",
+                    "outline": "#949184",
+                    "on-secondary": "#3f2c23",
+                    "surface-container-highest": "#3d332b",
+                    "on-tertiary-fixed": "#1b1d0d",
+                    "inverse-primary": "#645f3c",
+                    "on-secondary-container": "#cbafa2",
+                    "surface-variant": "#3d332b",
+                    "on-surface-variant": "#cbc6b9",
+                    "surface-container-lowest": "#140d06",
+                    "primary": "#f2eabd",
+                    "on-error": "#690005",
+                    "surface-container": "#271e16",
+                    "on-primary-fixed-variant": "#4c4827",
+                    "on-secondary-fixed-variant": "#574238",
+                    "outline-variant": "#49473c",
+                    "error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#474835",
+                    "secondary": "#dec1b3",
+                    "tertiary-fixed": "#e4e4ca",
+                    "on-primary": "#353113",
+                    "on-tertiary": "#303220",
+                    "on-primary-container": "#5c5835",
+                    "secondary-fixed-dim": "#dec1b3",
+                    "primary-fixed": "#ebe4b7",
+                    "surface-bright": "#42372f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "gutter": "20px",
+                    "margin": "24px",
+                    "md": "16px",
+                    "sm": "8px",
+                    "xxl": "64px",
+                    "xs": "4px",
+                    "xl": "40px",
+                    "unit": "4px"
+            },
+            "fontFamily": {
+                    "display-xl": ["Epilogue"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Epilogue"],
+                    "label-sm": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Epilogue"]
+            },
+            "fontSize": {
+                    "display-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.08em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #1A120B;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-body-md text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<nav class="bg-[#1A120B]/95 backdrop-blur-md docked full-width top-0 sticky z-50 border-b border-[#3C2A21] shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#D5CEA3] text-2xl" data-icon="coffee">coffee</span>
+<span class="font-['Epilogue'] tracking-tight text-2xl font-bold text-[#D5CEA3]">The Roasted Bean</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-['Epilogue'] tracking-tight text-[#D5CEA3] border-b-2 border-[#D5CEA3] pb-1" href="#">Меню</a>
+<a class="font-['Epilogue'] tracking-tight text-[#E5E5CB]/70 hover:text-[#E5E5CB] transition-colors" href="#">Наша история</a>
+<a class="font-['Epilogue'] tracking-tight text-[#E5E5CB]/70 hover:text-[#E5E5CB] transition-colors" href="#">Кофейни</a>
+</div>
+<div class="relative active:scale-95 transition-transform cursor-pointer hover:bg-[#3C2A21] p-2 rounded-lg">
+<span class="material-symbols-outlined text-[#D5CEA3]" data-icon="shopping_cart">shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-primary text-on-primary text-[10px] font-bold h-4 w-4 rounded-full flex items-center justify-center">3</span>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-6 py-xxl">
+<!-- Header Section -->
+<header class="mb-xl">
+<h1 class="font-display-xl text-display-xl text-primary mb-sm">Меню</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Наш выбор авторских напитков и свежей выпечки для истинных ценителей.</p>
+</header>
+<!-- Category Filters -->
+<div class="flex flex-wrap gap-md mb-xl">
+<button class="px-lg py-sm rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md">Всё меню</button>
+<button class="px-lg py-sm rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-label-md text-label-md">Эспрессо</button>
+<button class="px-lg py-sm rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-label-md text-label-md">Пуровер</button>
+<button class="px-lg py-sm rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-label-md text-label-md">Колд Брю</button>
+<button class="px-lg py-sm rounded-full bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-colors font-label-md text-label-md">Чай и другое</button>
+</div>
+<!-- Product Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- Product Card 1: Cappuccino -->
+<div class="group bg-[#3C2A21] rounded-[1.5rem] overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.4)] hover:ring-2 hover:ring-primary-container/30 transition-all duration-300">
+<div class="h-64 overflow-hidden relative">
+<img alt="Cappuccino" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 brightness-90" data-alt="A close-up shot of a perfectly crafted cappuccino in a ceramic mug, showcasing intricate latte art of a rosette. The scene is set in a dimly lit, high-end coffee shop with warm ambient lighting reflecting off dark wooden surfaces. The color palette features rich browns, creamy whites, and golden amber tones, evoking a cozy and premium atmosphere of slow living." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBK8J--HIrrSKo3mby0s6QQ0AeGKmW0vFp1LsJJMXIESaX1y5aDIXGity3Kp_vfki_hsAnzy1EzqAI56qUw5yxAyMACHKWdcWjsBtYZuoR9qz8--hOcgQLqpDIClhaQNMtAra_v1bUrBsV74oyfLjQWnkqjbRPQiZatNi84bNGwVzLrQSdU1YzlVOK5xN2KtNah7qqpJ6yrYYOTmakweaIdE9tt_PWwGLW0cbM31-fOwVTBmjK6nJdIrTNI0RnuEA91oahrGoPAwSA"/>
+<div class="absolute top-4 right-4">
+<span class="bg-[#1A120B]/80 backdrop-blur-md text-primary px-3 py-1 rounded-full text-label-sm font-label-sm uppercase tracking-widest">Фирменный</span>
+</div>
+</div>
+<div class="p-lg">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-primary">Классический капучино</h3>
+<span class="font-headline-md text-headline-md text-[#E5E5CB]">$5.50</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-body-md mb-lg line-clamp-2">
+                        Double shot of our house espresso balanced with steamed milk and a thick layer of silky micro-foam.
+                    </p>
+<div class="flex items-center justify-between">
+<div class="flex gap-xs">
+<span class="bg-surface-container-highest text-on-tertiary-fixed-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase">Ореховый</span>
+<span class="bg-surface-container-highest text-on-tertiary-fixed-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase">Мягкий</span>
+</div>
+<button class="flex items-center gap-2 bg-[#D5CEA3] text-[#1A120B] px-lg py-md rounded-xl font-label-md text-label-md active:scale-95 transition-all hover:shadow-[0_0_15px_rgba(213,206,163,0.3)]">Заказать <span class="material-symbols-outlined text-sm" data-icon="add_shopping_cart">add_shopping_cart</span></button>
+</div>
+</div>
+</div>
+<!-- Product Card 2: Nitro Cold Brew -->
+<div class="group bg-[#3C2A21] rounded-[1.5rem] overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.4)] hover:ring-2 hover:ring-primary-container/30 transition-all duration-300">
+<div class="h-64 overflow-hidden relative">
+<img alt="Nitro Cold Brew" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 brightness-90" data-alt="A tall glass of nitro cold brew coffee being poured, showing the cascading creamy head and deep mahogany liquid. The glass sits on a polished dark stone counter in a minimalist roastery. The lighting is low and dramatic, highlighting the texture of the bubbles and the rich, dark colors of the coffee. The mood is sophisticated and refreshing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8VJPJfv0eHJcVHQ6GuywaPmCzsagMxUFYLUUJzjunZfut5Zk3m-dlku7Rh9CcsY9jQYNcZSgkarpVYy2mpl75GXQnt-3Z4O9_Vsv1rH9D6oFcuF0LcNRI26n5zHxyePXRxOOOb0rzdbpPPHZltQcMIiKO-rQvC-Qmc9ORfr7NqOU31HFPTgsbni1HiwCIHhcXYAahnaQQmlgC9abV08w8u0CTqpfahf2L9O7KX-DKR2NRLSyYKP8zXBqIiVOtRUlIZYDHA4B3om8"/>
+</div>
+<div class="p-lg">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-primary">Нитро Колд Брю</h3>
+<span class="font-headline-md text-headline-md text-[#E5E5CB]">$6.25</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-body-md mb-lg line-clamp-2">
+                        Velvety smooth, nitrogen-infused cold brew served straight from the tap for a creamy, stout-like finish.
+                    </p>
+<div class="flex items-center justify-between">
+<div class="flex gap-xs">
+<span class="bg-surface-container-highest text-on-tertiary-fixed-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase">Насыщенный</span>
+<span class="bg-surface-container-highest text-on-tertiary-fixed-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase">Холодный</span>
+</div>
+<button class="flex items-center gap-2 bg-[#D5CEA3] text-[#1A120B] px-lg py-md rounded-xl font-label-md text-label-md active:scale-95 transition-all hover:shadow-[0_0_15px_rgba(213,206,163,0.3)]">Заказать <span class="material-symbols-outlined text-sm" data-icon="add_shopping_cart">add_shopping_cart</span></button>
+</div>
+</div>
+</div>
+<!-- Product Card 3: Cortado -->
+<div class="group bg-[#3C2A21] rounded-[1.5rem] overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.4)] hover:ring-2 hover:ring-primary-container/30 transition-all duration-300">
+<div class="h-64 overflow-hidden relative">
+<img alt="Cortado" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 brightness-90" data-alt="A small 4.5 oz glass of Cortado coffee placed on a rustic wooden table beside a small dish of water. The coffee features a perfect 1:1 ratio of espresso to steamed milk with a simple heart-shaped latte art. The lighting is soft morning sunlight filtering through a window, creating long, elegant shadows. The color palette is warm with deep ochre, cream, and espresso tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWxu4MIXrl4QkYWscM303IQe_uiOHxAfvBd2V2GHnt4AVDp9nVviEHA3wZUmIC7ivwgsWW4RUxHRUhLbdZ0xpjdFhUTt235QnaZqVDvDDA-hVRCrSS2iiWjIUFcCTyf8Wp7hVMS-A3lG3_imFxdWOEPZqULNBZyQO6HrUakIS8bw8eoo7DnYy2UnTjn1Zpk0NJN_f1DZAhZHPP8cY400zoB5IsibjlPyeXB3HY9DeAwiZUVVgNb6OwoRdGmGqtiVL-wsTC0lP8Mo4"/>
+</div>
+<div class="p-lg">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-primary">Кортадо</h3>
+<span class="font-headline-md text-headline-md text-[#E5E5CB]">$4.75</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-body-md mb-lg line-clamp-2">
+                        An equal ratio of espresso and steamed milk, designed to reduce acidity while maintaining bean integrity.
+                    </p>
+<div class="flex items-center justify-between">
+<div class="flex gap-xs">
+<span class="bg-surface-container-highest text-on-tertiary-fixed-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase">Баланс</span>
+</div>
+<button class="flex items-center gap-2 bg-[#D5CEA3] text-[#1A120B] px-lg py-md rounded-xl font-label-md text-label-md active:scale-95 transition-all hover:shadow-[0_0_15px_rgba(213,206,163,0.3)]">Заказать <span class="material-symbols-outlined text-sm" data-icon="add_shopping_cart">add_shopping_cart</span></button>
+</div>
+</div>
+</div>
+<!-- Product Card 4: Ethiopia Pour Over -->
+<div class="group bg-[#3C2A21] rounded-[1.5rem] overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.4)] hover:ring-2 hover:ring-primary-container/30 transition-all duration-300 lg:col-span-2">
+<div class="grid grid-cols-1 md:grid-cols-2">
+<div class="h-64 md:h-full overflow-hidden relative">
+<img alt="Pour Over" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 brightness-90" data-alt="An artisanal pour-over coffee setup with a copper kettle pouring water into a glass dripper over a wooden carafe. The steam rises gently into a dark, atmospheric room. The composition is artistic and precise, focusing on the movement of the water and the clarity of the coffee. The lighting is moody and focused, with warm highlights on the copper and glass." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAGVOkk1MEe4JtXioL_jKArsFpMsJ8lqXviE7FFctlhhu9lnHJdCH1HhJinE9rPEjiH8n798c9UNmKjlw54xHU05H5V-5Qt0jW7HJlN3Z1Yd6h2znqvthOn4gWs7weubfecKUMhumQiiS1yWXoEsSDDjUtD6kAW1j9iqUt35WMh98m9PvUuSIOy859fliTH1JxMAP0QRZ_Ys69d2lmTwnDbB7JUe2bOUyR5cidvTNALuRKkHZ8pl-R-Nax9yZnMgGbYDGVCju2pmo"/>
+</div>
+<div class="p-lg flex flex-col justify-center">
+<div class="mb-sm">
+<span class="text-primary-fixed-dim text-label-sm font-label-sm uppercase tracking-[0.2em]">Микролот</span>
+<h3 class="font-headline-lg text-headline-lg text-primary mt-xs">Эфиопия Иргачефф</h3>
+</div>
+<p class="text-on-surface-variant font-body-md text-body-md mb-lg">
+                            A delicate pour-over featuring floral notes of jasmine, bright lemon acidity, and a clean tea-like finish. Roasted light to preserve the origin's unique character.
+                        </p>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-[#E5E5CB]">$7.00</span>
+<button class="flex items-center gap-2 bg-[#D5CEA3] text-[#1A120B] px-xl py-md rounded-xl font-label-md text-label-md active:scale-95 transition-all hover:shadow-[0_0_20px_rgba(213,206,163,0.4)]">Заказать <span class="material-symbols-outlined text-sm" data-icon="add_shopping_cart">add_shopping_cart</span></button>
+</div>
+</div>
+</div>
+</div>
+<!-- Product Card 5: Lavender Matcha -->
+<div class="group bg-[#3C2A21] rounded-[1.5rem] overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.4)] hover:ring-2 hover:ring-primary-container/30 transition-all duration-300">
+<div class="h-64 overflow-hidden relative">
+<img alt="Lavender Matcha" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 brightness-90" data-alt="A vibrant green ceremonial grade matcha latte in a minimalist ceramic cup, topped with dried lavender petals. The drink sits on a rough stone surface against a deep brown background. The green of the matcha creates a stunning contrast with the dark, tactile environment. The lighting is soft and diffuse, emphasizing the smooth texture of the drink and the delicate floral accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2A9py8lqQLqgrmgdpmQDZGt32SUb0z9M8cF1HA_Ku37YCMRwpaeag0E-etOPEyMW35MBBeteKIpT1O2wG2pfbO1PvLBifb5da0GrxO7kn5cyC7WCaQD0tGibVyi_GOGBU2AkofsTz-uPV6x4Jift_p2oeRoP2l_mUU4CNaSuAfrPYpCOEBskIWlcnZ4Sz2Dqc7Ig3LSqsZv7g7UVHPbvsTLokhCqLAZqtDV7ODhsKWmp2pEeolgJdp1qCjt1RqF0Av4J0EDQlE2M"/>
+</div>
+<div class="p-lg">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-headline-md text-headline-md text-primary">Лавандовая матча</h3>
+<span class="font-headline-md text-headline-md text-[#E5E5CB]">$6.50</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-body-md mb-lg line-clamp-2">
+                        Ceremonial grade matcha whisked with house-made lavender syrup and choice of oat or almond milk.
+                    </p>
+<div class="flex items-center justify-between">
+<div class="flex gap-xs">
+<span class="bg-surface-container-highest text-on-tertiary-fixed-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase">Цветочный</span>
+<span class="bg-surface-container-highest text-on-tertiary-fixed-variant px-2 py-0.5 rounded text-[10px] font-bold uppercase">Землистый</span>
+</div>
+<button class="flex items-center gap-2 bg-[#D5CEA3] text-[#1A120B] px-lg py-md rounded-xl font-label-md text-label-md active:scale-95 transition-all hover:shadow-[0_0_15px_rgba(213,206,163,0.3)]">Заказать <span class="material-symbols-outlined text-sm" data-icon="add_shopping_cart">add_shopping_cart</span></button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#1A120B] full-width mt-xxl border-t border-[#3C2A21]">
+<div class="max-w-7xl mx-auto px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-['Epilogue'] text-lg font-semibold text-[#E5E5CB]">The Roasted Bean</span>
+<p class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#E5E5CB]/50">© 2024 The Roasted Bean. Создано для осознанной жизни.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#D5CEA3] cursor-pointer" href="#">Меню</a>
+<a class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#E5E5CB]/50 hover:text-[#D5CEA3] transition-colors cursor-pointer" href="#">Наша история</a>
+<a class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#E5E5CB]/50 hover:text-[#D5CEA3] transition-colors cursor-pointer" href="#">Кофейни</a>
+<a class="font-['Epilogue'] text-sm uppercase tracking-widest text-[#E5E5CB]/50 hover:text-[#D5CEA3] transition-colors cursor-pointer" href="#">Конфиденциальность</a>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full border border-[#3C2A21] flex items-center justify-center text-[#E5E5CB]/50 hover:text-[#D5CEA3] hover:border-[#D5CEA3] transition-all cursor-pointer">
+<span class="material-symbols-outlined text-xl" data-icon="share">share</span>
+</div>
+<div class="w-10 h-10 rounded-full border border-[#3C2A21] flex items-center justify-center text-[#E5E5CB]/50 hover:text-[#D5CEA3] hover:border-[#D5CEA3] transition-all cursor-pointer">
+<span class="material-symbols-outlined text-xl" data-icon="near_me">near_me</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- Floating Action Button (Cart for Mobile) -->
+<div class="md:hidden fixed bottom-8 right-6 z-40">
+<button class="bg-[#D5CEA3] text-[#1A120B] h-14 w-14 rounded-full flex items-center justify-center shadow-xl active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_basket">shopping_basket</span>
+<span class="absolute top-0 right-0 bg-[#3C2A21] text-[#D5CEA3] border-2 border-[#D5CEA3] text-[10px] h-5 w-5 rounded-full flex items-center justify-center font-bold">3</span>
+</button>
+</div>
+</body></html>
